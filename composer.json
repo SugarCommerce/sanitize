@@ -31,7 +31,7 @@
   "repositories": [
     {
       "type": "path",
-      "url": "../text",
+      "url": "../*",
       "options": {
         "symlink": false
       }
@@ -58,7 +58,7 @@
       "dealerdirect/phpcodesniffer-composer-installer": true
     }
   },
-  "minimum-stability": "stable",
+  "minimum-stability": "dev",
   "prefer-stable": true,
   "scripts": {
     "test": "phpunit",
